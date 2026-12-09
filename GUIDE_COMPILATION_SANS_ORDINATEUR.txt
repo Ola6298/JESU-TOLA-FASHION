@@ -1,0 +1,20 @@
+JESU TOLA FASHION — COMPILATION APK SANS ORDINATEUR
+
+Ce projet contient un workflow GitHub Actions pour tenter de compiler l'application dans le cloud.
+
+Depuis ton téléphone Android :
+1. Connecte-toi sur https://github.com/ (ou crée un compte).
+2. Crée un nouveau dépôt (repository) nommé JESU-TOLA-FASHION.
+3. Dans le dépôt, choisis Add file > Upload files.
+4. Décompresse cette archive sur ton téléphone, puis téléverse TOUS les fichiers et dossiers du dossier JesuTolaFashion-Android-v1, y compris le dossier caché .github.
+   Important : le fichier .github/workflows/android-apk.yml doit bien être présent à la racine du dépôt.
+5. Valide l'envoi (Commit changes).
+6. Ouvre l'onglet Actions du dépôt. Le workflow "Build JESU TOLA FASHION APK" doit démarrer.
+7. Si le build réussit, ouvre l'exécution terminée, puis télécharge l'artefact "JESU-TOLA-FASHION-debug-apk".
+8. Décompresse l'artefact sur ton téléphone et touche app-debug.apk pour l'installer. Android peut demander d'autoriser l'installation depuis cette source.
+
+À SAVOIR
+- Ce workflow compile une version de test (debug APK), pas une version de production signée.
+- Le code source n'a pas encore été validé par une compilation réussie. Si le build échoue, il faudra corriger les erreurs indiquées dans les journaux Actions.
+- Les fonctions Firebase, les comptes/rôles multi-utilisateurs et les modules non terminés ne deviennent pas opérationnels par le simple fait de compiler.
+- Ne partage jamais ton mot de passe GitHub ni des codes de connexion.
